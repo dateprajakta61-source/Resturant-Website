@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Restaurant Website</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                font-family: "Poppins", sans-serif;
+                background: url('https://images.unsplash.com/photo-1600891963938-24d066969f5d') no-repeat center/cover;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: #fff;
+                text-align: center;
+                background-attachment: fixed;
+            }
+
+            .caption {
+                background: rgba(0, 0, 0, 0.6);
+                padding: 40px 60px;
+                border-radius: 15px;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+                animation: fadeIn 2s ease-in-out;
+            }
+
+            .caption h1 {
+                font-size: 3rem;
+                margin-bottom: 15px;
+                color: #ffcc00;
+                text-transform: uppercase;
+            }
+
+            .caption p {
+                font-size: 1.2rem;
+                margin-bottom: 20px;
+            }
+
+            .btn {
+                padding: 12px 25px;
+                background: #ffcc00;
+                color: #000;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 1rem;
+                font-weight: bold;
+                transition: 0.3s;
+            }
+
+            .btn:hover {
+                background: #ffaa00;
+                transform: scale(1.05);
+            }
+
+            @keyframes fadeIn {
+                from {
+                    opacity: 0;
+                    transform: translateY(50px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="caption">
+            <h1>Welcome to Foodie Delight 🍽️</h1>
+            <p>Experience the taste of authentic cuisines, crafted with love and tradition.</p>
+            <button class="btn" onclick="reserveTable()">Reserve a Table</button>
+        </div>
+
+        <script>
+            function reserveTable() {
+                alert("Thank you for choosing Foodie Delight! We will reserve a table for you.");
+            }
+        </script>
+    </body>
+
+    </html>
+
+</body>
+
+</html>
